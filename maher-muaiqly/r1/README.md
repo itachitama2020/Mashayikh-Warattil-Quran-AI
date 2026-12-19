@@ -114,3 +114,5 @@
 - [سورة رقم 112](https://cdn.mp3quran.net/audio/maher-muaiqly/r1/112.mp3)
 - [سورة رقم 113](https://cdn.mp3quran.net/audio/maher-muaiqly/r1/113.mp3)
 - [سورة رقم 114](https://cdn.mp3quran.net/audio/maher-muaiqly/r1/114.mp3)
+
+[الفاتحة مع الاستعاذة](opening.mp3) · استعاذة القارئ من مقدمة سورة التوبة · [توقيت النسخة المضافة](opening.json)

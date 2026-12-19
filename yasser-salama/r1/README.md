@@ -114,3 +114,5 @@
 - [سورة رقم 112](https://cdn.mp3quran.net/audio/yasser-salama/r1/112.mp3)
 - [سورة رقم 113](https://cdn.mp3quran.net/audio/yasser-salama/r1/113.mp3)
 - [سورة رقم 114](https://cdn.mp3quran.net/audio/yasser-salama/r1/114.mp3)
+
+[الفاتحة مع الاستعاذة](opening.mp3) · استعاذة بصوت محمود خليل الحصري منفصلة عن صوت القارئ · [توقيت النسخة المضافة](opening.json)
